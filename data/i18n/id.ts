@@ -230,6 +230,8 @@ export const id: Dictionary = {
       'Aplikasi web pengelolaan arus kas untuk mencatat pemasukan, mengategorikan pengeluaran, membuat anggaran, dan memindai struk agar keuangan tetap terkendali.',
     'masb0ymas-com':
       'Situs pribadi dan blog seputar teknologi, pengembangan web, AI, dan Web3, lengkap dengan proyek unggulan dan tutorial.',
+    'montara-mail':
+      'Asisten email AI open-source yang menyatukan Gmail, Outlook, Yahoo, iCloud, Lark, Zoho, dan inbox IMAP apa pun dalam satu tempat. Agennya menyortir dan merangkum email masuk serta menyiapkan draf balasan untuk Anda setujui, dengan model apa pun yang kompatibel dengan OpenAI atau Anthropic, dan dapat di-host sendiri sebagai satu image Docker.',
   },
 
   about: {

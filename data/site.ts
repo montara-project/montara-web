@@ -65,6 +65,7 @@ export type ProjectSlug =
   | 'house-of-wizard'
   | 'moneyflow-id'
   | 'masb0ymas-com'
+  | 'montara-mail'
 
 export interface Project {
   slug: ProjectSlug
@@ -137,6 +138,13 @@ export const projects: Project[] = [
     category: 'Frontend',
     techStack: ['Next.js', 'React', 'Tailwind CSS'],
     link: 'https://masb0ymas.com',
+  },
+  {
+    slug: 'montara-mail',
+    title: 'Montara Mail',
+    category: 'Full-Stack',
+    techStack: ['Go', 'Fiber', 'PostgreSQL', 'React', 'Docker'],
+    link: 'https://montaramail.web.id',
   },
 ]
 

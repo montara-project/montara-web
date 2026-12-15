@@ -234,6 +234,8 @@ export const en = {
       'A cashflow management web app that helps users track income, categorize expenses, create budgets, and scan receipts to stay in control of their finances.',
     'masb0ymas-com':
       'A personal website and blog covering technology, web development, AI, and Web3, with featured projects and tutorials.',
+    'montara-mail':
+      'An open-source AI email assistant that unifies Gmail, Outlook, Yahoo, iCloud, Lark, Zoho, and any IMAP inbox into one place. Its agent sorts and summarizes incoming mail and drafts replies for your approval, using any OpenAI- or Anthropic-compatible model — self-hostable as a single Docker image.',
   } satisfies Record<ProjectSlug, string>,
 
   about: {
